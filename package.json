@@ -1,0 +1,21 @@
+{
+  "name": "travel-and-map",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Full-stack Travel & Map platform refactored from a freshman Java Swing project into a clean React + TypeScript + Express + SQLite architecture.",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "start": "node scripts/start-all.mjs",
+    "dev": "node scripts/start-all.mjs",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspace=backend && npm run build --workspace=frontend",
+    "typecheck": "npm run typecheck --workspace=backend && npm run typecheck --workspace=frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
